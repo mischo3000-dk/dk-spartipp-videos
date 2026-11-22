@@ -1,0 +1,53 @@
+{
+ "topic": "Überspannungsschutz bei Gewitter",
+ "style": {
+  "seed": 2
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.5,
+   "emoji": "🌩️",
+   "kicker": "FÜR HAUSBESITZER",
+   "title": "Gewitter – und der Fernseher ist hin?",
+   "sub": "Der Blitz muss Ihr Haus dafür gar nicht treffen."
+  },
+  {
+   "type": "point",
+   "dur": 4.5,
+   "emoji": "⚡",
+   "kicker": "DAS PROBLEM",
+   "title": "Die Spitze kommt per Leitung",
+   "body": "Ein Einschlag in der Nähe reicht: Über Strom-, Telefon- und Antennenleitungen gelangt die Überspannung ins Haus."
+  },
+  {
+   "type": "point",
+   "dur": 4.5,
+   "emoji": "🛡️",
+   "kicker": "DIE LÖSUNG",
+   "title": "Schutz direkt im Zählerschrank",
+   "body": "Überspannungsableiter leiten die Spitze sicher zur Erde ab – bevor sie Heizung, Fernseher und Computer erreicht."
+  },
+  {
+   "type": "stat",
+   "dur": 6.0,
+   "kicker": "WUSSTEN SIE?",
+   "value": 180000,
+   "size": 140,
+   "label": "Blitz- und Überspannungsschäden zählten die Versicherer 2025 in Deutschland",
+   "source": "Quelle: GDV, Blitzbilanz 2025 · Ø 1.760 € pro Schaden"
+  },
+  {
+   "type": "bullets",
+   "dur": 4.5,
+   "kicker": "UNSER TIPP",
+   "title": "So schützen Sie Ihr Haus",
+   "items": [
+    "Schutz im Zählerschrank",
+    "Auch Telefon & Antenne",
+    "Feinschutz für Geräte",
+    "Vom Meister prüfen"
+   ]
+  }
+ ]
+}
