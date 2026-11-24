@@ -1,0 +1,52 @@
+{
+ "topic": "Weihnachtsbeleuchtung sicher: Lichterketten, Mehrfachstecker, Außensteckdosen",
+ "style": {
+  "seed": 3
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.5,
+   "emoji": "🎄",
+   "kicker": "FÜR HAUSBESITZER",
+   "title": "Ist Ihre Lichterkette wirklich sicher?",
+   "sub": "Drei Dinge, die Sie vor dem Einschalten prüfen sollten."
+  },
+  {
+   "type": "point",
+   "dur": 4.5,
+   "emoji": "🔌",
+   "kicker": "DAS PROBLEM",
+   "title": "Alte Ketten, volle Steckerleisten",
+   "body": "Glühlampen-Ketten werden heiß, Mehrfachstecker in Reihe überlasten, Wohnraum-Ketten im Regen riskieren Kurzschluss."
+  },
+  {
+   "type": "point",
+   "dur": 4.5,
+   "emoji": "💡",
+   "kicker": "DIE LÖSUNG",
+   "title": "LED, IP44 und ein FI-Schutz",
+   "body": "LED-Ketten mit GS-Zeichen, draußen nur IP44 oder besser – an Außensteckdosen mit FI-Schutzschalter."
+  },
+  {
+   "type": "stat",
+   "dur": 6.0,
+   "kicker": "WUSSTEN SIE?",
+   "value": 6000,
+   "label": "zusätzliche Feuerschäden zählen Versicherer rund um Advent und Weihnachten",
+   "source": "Quelle: GDV, Daten 2024 · Ø 4.900 € pro Schaden"
+  },
+  {
+   "type": "bullets",
+   "dur": 4.5,
+   "kicker": "UNSER TIPP",
+   "title": "So leuchtet es sicher",
+   "items": [
+    "Kabel vorher prüfen",
+    "Steckerleisten nie in Reihe",
+    "Außen: IP44 & FI-Schutz",
+    "Zeitschaltuhr nutzen"
+   ]
+  }
+ ]
+}
