@@ -1,0 +1,67 @@
+{
+ "topic": "Wärmepumpe mit PV kombinieren",
+ "style": {
+  "seed": 4
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.5,
+   "emoji": "☀️",
+   "kicker": "FÜR HAUSBESITZER",
+   "title": "Wärmepumpe mit Strom vom eigenen Dach?",
+   "sub": "So senken Sie Ihre Heizkosten spürbar."
+  },
+  {
+   "type": "point",
+   "dur": 4.5,
+   "emoji": "🧾",
+   "kicker": "DAS PROBLEM",
+   "title": "Heizstrom aus dem Netz ist teuer",
+   "body": "Eine Wärmepumpe braucht im Jahr schnell 4.000 kWh Strom – komplett eingekauft summiert sich das deutlich."
+  },
+  {
+   "type": "point",
+   "dur": 4.5,
+   "emoji": "🔌",
+   "kicker": "DIE LÖSUNG",
+   "title": "PV und Wärmepumpe verbinden",
+   "body": "Ein Energiemanagement lässt die Wärmepumpe bevorzugt laufen, wenn die Sonne scheint – Warmwasser inklusive."
+  },
+  {
+   "type": "calc",
+   "dur": 8.0,
+   "kicker": "DIE RECHNUNG",
+   "title": "Einfamilienhaus mit Wärmepumpe",
+   "rows": [
+    {
+     "label": "NUR NETZSTROM",
+     "desc": "4.000 kWh × 35 ct",
+     "value": "4.000 kWh",
+     "eur": 1400
+    },
+    {
+     "label": "MIT EIGENER PV",
+     "desc": "25 % vom Dach · 3.000 kWh Netz",
+     "value": "3.000 kWh",
+     "eur": 1130
+    }
+   ],
+   "save": 270,
+   "save_sub": "pro Jahr · nur beim Heizstrom",
+   "foot": "Beispielrechnung · Annahmen: 4.000 kWh WP-Strom, 35 ct/kWh, 25 % Solaranteil ohne Speicher, 8 ct/kWh entgangene Einspeisung"
+  },
+  {
+   "type": "bullets",
+   "dur": 4.5,
+   "kicker": "UNSER TIPP",
+   "title": "So holen Sie mehr heraus",
+   "items": [
+    "Energiemanagement nutzen",
+    "Warmwasser mittags",
+    "Speicher prüfen lassen",
+    "Vom Meister planen"
+   ]
+  }
+ ]
+}
