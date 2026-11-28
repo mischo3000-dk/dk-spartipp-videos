@@ -1,0 +1,54 @@
+{
+ "topic": "Videoüberwachung und Zutrittskontrolle im Betrieb",
+ "style": {
+  "seed": 5
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.5,
+   "emoji": "🏭",
+   "kicker": "FÜR FIRMENINHABER",
+   "title": "Wer war nachts in Ihrer Halle?",
+   "sub": "Sicherheit für Betrieb, Lager und Werkstatt."
+  },
+  {
+   "type": "point",
+   "dur": 4.5,
+   "emoji": "🔑",
+   "kicker": "DAS PROBLEM",
+   "title": "Schlüssel weg – Schloss tauschen",
+   "body": "Verlorene Schlüssel, offene Rolltore, Geräte verschwinden – und niemand weiß, wer wann im Gebäude war."
+  },
+  {
+   "type": "point",
+   "dur": 4.5,
+   "emoji": "📹",
+   "kicker": "DIE LÖSUNG",
+   "title": "Kamera plus Zutrittskontrolle",
+   "body": "Kameras sichern Außenbereich und Tore, Chip-Leser regeln Türen. Verlorener Chip? Einfach sperren statt Schlösser tauschen."
+  },
+  {
+   "type": "stat",
+   "dur": 6.0,
+   "kicker": "WUSSTEN SIE?",
+   "prefix": "",
+   "value": 60,
+   "suffix": " %",
+   "label": "der Firmen melden Diebstahl von IT-Geräten – sicher oder vermutet",
+   "source": "Quelle: Bitkom, Wirtschaftsschutz 2026"
+  },
+  {
+   "type": "bullets",
+   "dur": 4.5,
+   "kicker": "UNSER TIPP",
+   "title": "Darauf achten wir",
+   "items": [
+    "Nur eigenes Gelände",
+    "Pausenräume tabu",
+    "Hinweisschilder setzen",
+    "Chips sofort sperrbar"
+   ]
+  }
+ ]
+}
